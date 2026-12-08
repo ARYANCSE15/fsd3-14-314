@@ -115,23 +115,26 @@ export default function App()  {
 */}
 
 
-import BookList from "./components/BookList";
+//import BookList from "./components/BookList";
 import { useState } from "react";
+import MyButton from "./components/MyButton";
 
-export default function App() {
+{/*export default function App() {
   //let counter = 1;
 
   const [counter, setCounter] = useState(10);
   function handleClick() {
+    //counter++ ;
     setCounter(counter + 1);
     console.log('counter:', counter);
-  }
+  } */}
+
+  export default function App() {
     return (
         <>
-            <h1>Hello React</h1>
-            {/*<BookList />*/}
-            <h2>Counter:{counter}</h2>
-            <button onClick={handleClick}>Click me</button>
+           <MyButton />
+           <MyButton />
+           <MyButton />
         </>
     );
 }
