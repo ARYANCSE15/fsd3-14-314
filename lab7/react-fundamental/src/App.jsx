@@ -118,10 +118,12 @@ export default function App()  {
 import BookList from "./components/BookList";
 
 export default function App() {
+  let counter=1;
     return (
         <>
             <h1>Hello React</h1>
             <BookList />
+            <h2>Counter: {counter}</h2>
         </>
     );
 }
