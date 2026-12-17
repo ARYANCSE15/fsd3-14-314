@@ -1,30 +1,14 @@
-import { useState } from "react";
-import MyButton from "./components/MyButton";
-import Products from "./components/Products";
-import StateTest from "./components/StateTest";
+// function must return single element
+// <> </> is used to return multiple elements
+// component - any js function returns html directly
+// component can be called as html tag
+// the tag must be closed
+// component first character must be capital letter
+
+//import MyButton from "./components/MyButton.jsx";
+import Login from "./components/Login.jsx";
 
 export default function App() {
-  const [counter, setCounter] = useState(1);
+  return <Login />;
 
-  return (
-    <>
-      <h1>Hello React</h1>
-
-      <h2>Counter: {counter}</h2>
-
-      <button onClick={() => setCounter(counter + 1)}>
-        Click Me
-      </button>
-
-      <MyButton />
-
-      <button onClick={() => setCounter(counter - 1)}>
-        Decrease
-      </button>
-
-      <Products />
-
-      <StateTest />
-    </>
-  );
 }
